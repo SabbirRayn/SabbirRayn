@@ -29,15 +29,15 @@ My background is a BBA in Finance & Marketing, so I build from the business side
 
 | Project | What it does | Built with | Status |
 |---|---|---|---|
-| **NogorTAB** | Multi-profile browser for agency teams — isolated profile, proxy/IP, timezone, geolocation and fingerprint per workspace | Desktop app, local-first | [Live page](https://nogortab.web.app/) · Private source |
-| **MetaFact** | PDF metadata management tool with a hand-written XMP engine — untouched fields stay byte-for-byte identical | Python | [Live page](https://meta-fact.web.app/) · Internal |
-| **DesignFlow** | Design department order queue — FIFO with admin-approved priority, one active order per designer, prayer-break auto-pause | Apps Script · Sheets | Internal |
-| **Invoice Studio** | Invoice generator with live preview, templates, private per-user invoices and settable PDF metadata | Apps Script · Sheets | [Live demo](https://invoice-world.web.app/) · Private source |
+| [**NogorTAB**](https://github.com/SabbirRayn/nogortab) | Multi-profile browser for agency teams — isolated profile, proxy/IP, timezone, geolocation and fingerprint per workspace | Desktop app, local-first | [Live page](https://nogortab.web.app/) · Private source |
+| [**MetaFact**](https://github.com/SabbirRayn/metafact) | PDF metadata management tool with a hand-written XMP engine — untouched fields stay byte-for-byte identical | Python | [Live page](https://meta-fact.web.app/) · Internal |
+| [**DesignFlow**](https://github.com/SabbirRayn/designflow) | Design department order queue — FIFO with admin-approved priority, one active order per designer, prayer-break auto-pause | Apps Script · Sheets | Internal |
+| [**Invoice Studio**](https://github.com/SabbirRayn/invoice-studio) | Invoice generator with live preview, templates, private per-user invoices and settable PDF metadata | Apps Script · Sheets | [Live demo](https://invoice-world.web.app/) · Private source |
 | **Employee Task Management** | Task and team workflow system for office operations | Web app | Internal |
 | **ISP Billing System** | Monthly billing for every subscriber — invoicing, due tracking and reporting | Web app | Client project |
 | **E-commerce Platform** | Online store platform for small businesses | Web app | Client project |
 | **AI Lead Agent** | AI chat agent that answers and qualifies leads around the clock | AI automation | Client project |
-| **Portfolio Website** | This site — editorial hero, card-deal brand showcase, career timeline | HTML · CSS · JS | [sabbirrayn.iam.bd](https://sabbirrayn.iam.bd/) · Private source |
+| [**Portfolio Website**](https://github.com/SabbirRayn/sabbirrayn-portfolio) | This site — editorial hero, card-deal brand showcase, career timeline | HTML · CSS · JS | [sabbirrayn.iam.bd](https://sabbirrayn.iam.bd/) · Private source |
 
 ## Brands I run and grow
 
