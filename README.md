@@ -33,10 +33,13 @@ My background is a BBA in Finance & Marketing, so I build from the business side
 | [**MetaFact**](https://github.com/SabbirRayn/metafact) | PDF metadata management tool with a hand-written XMP engine — untouched fields stay byte-for-byte identical | Python | [Live page](https://meta-fact.web.app/) · Internal |
 | [**DesignFlow**](https://github.com/SabbirRayn/designflow) | Design department order queue — FIFO with admin-approved priority, one active order per designer, prayer-break auto-pause | Apps Script · Sheets | Internal |
 | [**Invoice Studio**](https://github.com/SabbirRayn/invoice-studio) | Invoice generator with live preview, templates, private per-user invoices and settable PDF metadata | Apps Script · Sheets | [Live demo](https://invoice-world.web.app/) · Private source |
-| **Employee Task Management** | Task and team workflow system for office operations | Web app | Internal |
-| **ISP Billing System** | Monthly billing for every subscriber — invoicing, due tracking and reporting | Web app | Client project |
-| **E-commerce Platform** | Online store platform for small businesses | Web app | Client project |
-| **AI Lead Agent** | AI chat agent that answers and qualifies leads around the clock | AI automation | Client project |
+| [**Employee Task Management**](https://github.com/SabbirRayn/employee-task-management) | Task and team workflow system for office operations | Web app | Internal |
+| [**ISP Billing System**](https://github.com/SabbirRayn/isp-billing-system) | Monthly billing for every subscriber — invoicing, due tracking and reporting | Web app | Client project |
+| [**E-commerce Platform**](https://github.com/SabbirRayn/ecommerce-platform) | Online store platform for small businesses | Web app | Client project |
+| [**AI Lead Agent**](https://github.com/SabbirRayn/ai-lead-agent) | AI chat agent that answers and qualifies leads around the clock | AI automation | Client project |
+| [**PDF417 Barcode Generator**](https://github.com/SabbirRayn/pdf417-barcode-generator) | PDF417 barcode generation for document and metadata workflows | Web tool | Private source |
+| [**Social Hub SaaS**](https://github.com/SabbirRayn/social-hub-saas) | One-click posting to a business's social pages, unified inbox/leads and website live chat | SaaS | In development |
+| [**Virtual Number Service**](https://github.com/SabbirRayn/virtual-number-service) | Second-line US numbers for calls and SMS, in 1/3/6/12-month packages | Telephony APIs | In development |
 | [**Portfolio Website**](https://github.com/SabbirRayn/sabbirrayn-portfolio) | This site — editorial hero, card-deal brand showcase, career timeline | HTML · CSS · JS | [sabbirrayn.iam.bd](https://sabbirrayn.iam.bd/) · Private source |
 
 ## Brands I run and grow
